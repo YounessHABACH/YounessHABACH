@@ -1,5 +1,3 @@
 - 👋 Hi, I’m Youness HABACH
-- 👀 I’m interested in Web developement (Full Stack) and Data Science development 
-- 🌱 I’m currently renforcing my knowldge in Spring and angular
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 👀 I’m interested in Web developement (Full Stack) and AI development 
+- 🌱 I’m currently renforcing my knowldge in Claude Code dedicated to Spring and angular
